@@ -1,0 +1,1 @@
+Token is a security credentials that is generated for user Authorization which allows users to access/modify the Database.
